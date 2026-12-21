@@ -69,7 +69,7 @@
 
 // //================================================================================
 
-// Homework
+//                                          Homework
 
 //  1.  Bahosi 5, 4, 3 bo’lgan o’quvchilarni ismlaridan iborat massiv
 // qaytaruvchi getNamesByGrade(students, grade) funksiya tuzing.
@@ -79,23 +79,37 @@
 // 4 baho - (70 - 85)
 // 3 baho – (60 - 70)
 
-const students = [
-  { name: "Quincy", percent: 96 },
-  { name: "Jason", percent: 84 },
-  { name: "Alexis", percent: 100 },
-  { name: "Sam", percent: 65 },
-  { name: "Katie", percent: 90 },
-  { name: "Anna", percent: 75 },
-];
+// const students = [
+//   { name: "Quincy", percent: 96 },
+//   { name: "Jason", percent: 84 },
+//   { name: "Alexis", percent: 100 },
+//   { name: "Sam", percent: 65 },
+//   { name: "Katie", percent: 90 },
+//   { name: "Anna", percent: 75 },
+// ];
 
-let grades = students.map((object) => {
-  if (object.percent >= 85) {
-    return { ...object, grade: 5 };
-  } else if (object.percent >= 70) {
-    return { ...object, grade: 4 };
-  } else if (object.percent >= 60) {
-    return { ...object, grade: 3 };
-  }
-});
-console.log(grades);
+// function getNamesByGrade(students, grade) {
+//   return students.map((student) => {
+//       if (student.percent >= 85) {
+//         student.grade = 5;
+//       } else if (student.percent >= 70) {
+//         student.grade = 4;
+//       } else if (student.percent >= 60) {
+//         student.grade = 3;
+//       }
+//       return student;
+//     }).filter((student) => student.grade === grade).map((student) => student.name);
+// }
+// console.log(getNamesByGrade(students, 5));
 
+// ==============================================================================================
+
+// 3.  Massiv elementlari kvadratlaridan hosil bo’lgan massiv hosil
+// qiling. (map)
+
+// let son = [1, 2, 3, 4, 5, 6];
+// let newArr=son.map((num)=>{
+// return num*num
+// })
+// console.log(newArr);
+// ==============================================================================================
